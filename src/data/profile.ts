@@ -139,7 +139,7 @@ export const languages = ['Arabe', 'Français', 'Anglais', 'Italien']
 export const qualities = ['Rigueur', "Esprit d'analyse", 'Travail en équipe', 'Autonomie', 'Curiosité']
 export const interests = ['Taekwondo', 'Voyages & découverte culturelle', 'Histoire (civilisations anciennes & Moyen Âge)']
 
-export type ProjectCategory = 'Frontend' | 'Fullstack' | 'IoT'
+export type ProjectCategory = 'Frontend' | 'Fullstack' | 'DevOps' | 'Autre'
 
 export interface Project {
   id: string
